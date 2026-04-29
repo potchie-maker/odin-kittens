@@ -1,24 +1,6 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+This is a simple project that is an implementation of a data-producing API, meaning
+that the controller methods will be returning data instead of HTML.
 
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+The page for this project can be found [here](https://www.theodinproject.com/lessons/ruby-on-rails-kittens-api).
