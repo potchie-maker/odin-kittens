@@ -24,6 +24,12 @@
   </head>
 
   <body>
+    <div>
+      <%= params %>
+    </div>
+    <%= link_to "ALL OF THE KITTENS!", root_path %>
+    <p class="notice"><%= notice %></p>
+    <p class="alert"><%= alert %></p>
     <%= yield %>
   </body>
 </html>

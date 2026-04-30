@@ -1,0 +1,8 @@
+<% content_for :title, "Kitten" %>
+
+<%= render @kitten %>
+
+<div>
+  <%= link_to "Change the kitten", edit_kitten_path(@kitten) %>
+  <%= button_to "Get rid of this kitten", @kitten, method: :delete %>
+</div>

@@ -1,0 +1,15 @@
+<% content_for :title, "Kittens" %>
+
+<%= link_to "Save a new kitten", new_kitten_path %>
+
+<h1>Kittens</h1>
+
+<% @kittens.each do |kitten| %>
+  <p>
+    <%= render kitten %>
+    <div>
+      <%= link_to "See the kitten", kitten_path(kitten) %>
+      <%= button_to "Get rid of this kitten", kitten, method: :delete %>
+    </div>
+  </p>
+<% end %>

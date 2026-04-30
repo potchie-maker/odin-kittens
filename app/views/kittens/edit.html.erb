@@ -1,0 +1,7 @@
+<% content_for :title, "Edit Kitten" %>
+
+<%= render "form", kitten: @kitten %>
+
+<div>
+  <%= button_to "Get rid of this kitten", @kitten, method: :delete %>
+</div>
